@@ -1,0 +1,25 @@
+{
+  "name": "cl0udm00n-r0b0x",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Thefnafshipperb/Cl0udm00n-r0b0x.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Thefnafshipperb/Cl0udm00n-r0b0x/issues"
+  },
+  "homepage": "https://github.com/Thefnafshipperb/Cl0udm00n-r0b0x#readme",
+  "dependencies": {
+    "express": "^5.3.0",
+    "unblocker": "^2.3.1"
+  }
+}
